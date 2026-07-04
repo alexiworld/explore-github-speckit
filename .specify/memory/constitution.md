@@ -1,50 +1,47 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+Version change: 1.0.0 -> 1.0.1
+Modified principles: Clean Code Discipline -> Clean Code, Simple UX, Responsive Design, Minimal Dependencies (wording tightened)
+Added sections: none
+Removed sections: none
+Templates requiring updates: .specify/templates/plan-template.md ✅ updated, .specify/templates/spec-template.md ✅ updated, .specify/templates/tasks-template.md ✅ updated
+Follow-up TODOs: none
+-->
+
+# doit-speckit Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Clean Code
+Code MUST be readable, minimal, and maintainable. Components and pages MUST use clear names, straightforward structure, and single-purpose modules. Complexity MUST be justified by user value and avoided when simpler solutions suffice.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Simple UX
+The user experience MUST be intuitive, direct, and low-friction. Interfaces MUST minimize unnecessary choice, keep primary actions obvious, and present information in the clearest path to completion.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Responsive Design
+All user-facing layouts MUST work well across mobile, tablet, and desktop viewports. Responsive behavior MUST be implemented with Tailwind CSS utilities and MUST preserve readability, spacing, and navigation at every size.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Minimal Dependencies
+The project MUST use only the stack declared in package.json: Next.js 16.2.10, React 19.2.4, and Tailwind CSS ^4. New dependencies MUST be avoided unless they are essential, justified, and approved. Built-in framework capabilities MUST be preferred over extra packages.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Technology Constraints
+- The application MUST be built with Next.js 16.2.10.
+- The UI runtime MUST be React 19.2.4.
+- Styling and responsive layout MUST use Tailwind CSS ^4 from package.json.
+- No additional client-side framework, CSS-in-JS library, state-management library, or build processor may be introduced without explicit approval.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+No automated testing is permitted under any circumstances. Unit tests, integration tests, and end-to-end tests MUST NOT be added, created, or maintained.
+- Validation MUST come from manual walkthroughs, code review, and direct inspection of the implemented experience.
+- Changes MUST be reviewed for clarity, UX simplicity, responsiveness, and dependency minimalism.
+- This constitution supersedes any prior guidance that suggests adding test scaffolding or test automation.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes other development guidance in this repository.
+- Every dependency addition requires explicit approval and a written rationale.
+- Design and implementation decisions MUST align with the core principles before merge.
+- Amendments require a documented change summary and a version update.
+- PR reviewers MUST enforce compliance and reject work that violates the constitution.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+**Version**: 1.0.1 | **Ratified**: 2026-07-03 | **Last Amended**: 2026-07-04
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
