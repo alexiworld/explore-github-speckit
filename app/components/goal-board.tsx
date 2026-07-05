@@ -41,9 +41,9 @@ export default function GoalBoard({
     const sortable = Sortable.create(listRef.current, {
       animation: 180,
       handle: ".drag-handle",
-      ghostClass: "opacity-60",
-      chosenClass: "ring-2 ring-slate-300",
-      dragClass: "scale-[1.01] shadow-lg",
+      ghostClass: "sortable-ghost",
+      chosenClass: "sortable-chosen",
+      dragClass: "sortable-drag",
       onEnd: (event) => {
         if (
           event.oldIndex === undefined ||
