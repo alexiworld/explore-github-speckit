@@ -8,3 +8,5 @@ select copilot and windows powershell
 /speckit.clarify
 
 /speckit.plan plan this using tailwind @theme for theme colours, local storage for goals, and shadcn for UI components. Use date-fns for date formating. No unit tests, integration tests, or e2e tests needed.
+
+/speckit.tasks 
