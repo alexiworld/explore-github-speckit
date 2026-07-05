@@ -14,3 +14,5 @@ select copilot and windows powershell
 /speckit.analyze 
 
 /speckit.implement 
+
+/speckit.specify drag and drop - let's make it so that users can reorder goals by dragging and dropping them above or below other goals in the list.
