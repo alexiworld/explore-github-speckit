@@ -24,3 +24,7 @@ Video 9/9
 /speckit.plan Plan this using the sortable library for sorting list items and tailwind for styling. No testing whatsoever.
 
 /speckit.tasks 
+
+(skipping /speckit.analyze)
+
+/speckit.implement 

@@ -12,12 +12,14 @@ type GoalCardProps = {
   goal: Goal;
   onComplete: (id: string) => void;
   onDelete: (id: string) => void;
+  isReorderable?: boolean;
 };
 
 export default function GoalCard({
   goal,
   onComplete,
   onDelete,
+  isReorderable = false,
 }: GoalCardProps) {
   const endDate = parseISO(goal.endDate);
   const remainingDays = differenceInCalendarDays(endDate, new Date());
@@ -38,7 +40,7 @@ export default function GoalCard({
       }`}
     >
       <div className="mb-3 flex items-start justify-between gap-4">
-        <div>
+        <div className="min-w-0 flex-1">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-500">
             {goal.completed ? "Completed" : "Active"}
           </p>
@@ -46,6 +48,12 @@ export default function GoalCard({
             {goal.title}
           </h3>
         </div>
+
+        {isReorderable ? (
+          <div className="drag-handle flex h-9 w-9 shrink-0 cursor-grab items-center justify-center rounded-full border border-slate-200 bg-slate-50 text-slate-500 transition hover:border-slate-300 hover:bg-white">
+            <span className="text-lg leading-none">⋮⋮</span>
+          </div>
+        ) : null}
       </div>
 
       <div className="space-y-2 text-sm text-slate-600">

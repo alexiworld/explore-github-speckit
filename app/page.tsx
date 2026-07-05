@@ -52,10 +52,7 @@ export default function Home() {
   }, [goals, hydrated]);
 
   const activeGoals = useMemo(
-    () =>
-      goals
-        .filter((goal) => !goal.completed)
-        .sort((a, b) => a.endDate.localeCompare(b.endDate)),
+    () => goals.filter((goal) => !goal.completed),
     [goals],
   );
 
@@ -93,6 +90,13 @@ export default function Home() {
 
   const handleDeleteGoal = (id: string) => {
     setGoals((current) => current.filter((goal) => goal.id !== id));
+  };
+
+  const handleReorderActiveGoals = (reorderedActiveGoals: Goal[]) => {
+    setGoals((current) => {
+      const completedGoals = current.filter((goal) => goal.completed);
+      return [...reorderedActiveGoals, ...completedGoals];
+    });
   };
 
   if (!hydrated) {
@@ -149,6 +153,8 @@ export default function Home() {
             emptyCopy="No active goals yet. Add one to get started."
             onComplete={handleCompleteGoal}
             onDelete={handleDeleteGoal}
+            onReorder={handleReorderActiveGoals}
+            isActiveList
           />
 
           <GoalBoard
