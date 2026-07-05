@@ -22,3 +22,5 @@ Video 9/9
 /speckit.clarify 
 
 /speckit.plan Plan this using the sortable library for sorting list items and tailwind for styling. No testing whatsoever.
+
+/speckit.tasks 
