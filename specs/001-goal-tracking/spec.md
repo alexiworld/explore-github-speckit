@@ -27,7 +27,7 @@ A user opens the app and immediately understands which goals are still active an
 
 ### User Story 2 - Manage goal completion and removal (Priority: P1)
 
-A user can mark a goal as complete and then move it to the completed column or remove it permanently.
+A user can mark a goal as complete and then immediately choose to move it to the completed column or remove it permanently.
 
 **Why this priority**: Goal completion and cleanup are central actions that determine whether the experience feels useful and manageable.
 
@@ -35,7 +35,7 @@ A user can mark a goal as complete and then move it to the completed column or r
 
 **Acceptance Scenarios**:
 
-1. **Given** an active goal is visible, **When** the user checks its checkbox, **Then** the goal can be moved to the completed column or deleted permanently.
+1. **Given** an active goal is visible, **When** the user checks its checkbox, **Then** the user sees immediate actions to move it to the completed column or delete it permanently.
 2. **Given** a goal has been moved to completed, **When** the user views the app, **Then** it appears in the completed goals area.
 
 ---
@@ -69,7 +69,7 @@ A user can add a new goal from the main page using a simple modal form.
 - **FR-002**: The current goals section MUST show each active goal and the number of days remaining until its end date.
 - **FR-003**: The completed goals section MUST show goals that have been completed by the user.
 - **FR-004**: Each goal MUST provide a checkbox-based action that allows the user to mark it as complete.
-- **FR-005**: When a goal is marked complete, the user MUST be able to move it into the completed goals section or permanently delete it.
+- **FR-005**: When a goal is marked complete, the user MUST be able to move it into the completed goals section or permanently delete it through immediate actions shown in the UI.
 - **FR-006**: The app MUST provide a way to create a new goal through a modal form that accepts a title and an end date.
 - **FR-007**: Goals that are within three days of their end date MUST be visually highlighted to communicate urgency.
 - **FR-008**: The interface MUST use a modern light theme with soft pastel colours that feel friendly and approachable.
