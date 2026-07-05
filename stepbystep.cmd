@@ -12,3 +12,5 @@ select copilot and windows powershell
 /speckit.tasks 
 
 /speckit.analyze 
+
+/speckit.implement 
